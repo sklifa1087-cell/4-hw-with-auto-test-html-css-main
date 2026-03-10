@@ -9,14 +9,14 @@
     margin: 0px auto;
     max-width: 1180px; /* ⚠️ ОБРАТИ ВНИМАНИЕ - максимальная ширина увеличилась на размер отступов, чтобы ширина контента оставалась корректной */
     /* 📍 Свойство для внутрених отступов */
-    padding: 20px;
+    padding: 0px 20px;
 }
 
 body {
     font-family: "Inter", sans-serif; 
     color: #303030;
     /* 📍 Минимальная ширина */ 
-    min-height: 768px;
+    min-width: 375px;
 }
 
 header {
@@ -227,8 +227,8 @@ footer {
 
     .main-image {
         /* 📍 Максимальная ширина для главного изображения в % */
-        max-width: 728px;
-        width: 100%;
+        width: 728px;
+        max-width: 100%;
     }
 
     .text-wrapper {
@@ -254,12 +254,12 @@ footer {
 @media screen and (max-width: 376px) {
     .main-section {
         /* 📍 Внутренние отступы сверху и снизу */
-        padding-top: 30px 0 60px;
+        padding-top: 60px 0 100px;
     }
 
     .main-section .wrapper {
         /* 📍 Отступ между изображением и блоком с текстом */
-        padding-bottom: 40px;
+        padding-bottom: 60px;
     }
 
     .main-title {
