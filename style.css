@@ -254,7 +254,7 @@ footer {
 @media screen and (max-width: 376px) {
     .main-section {
         /* 📍 Внутренние отступы сверху и снизу */
-        padding-top: 60px 0px 100px;
+        padding: 60px 0px 100px;
     }
 
     .main-section .wrapper {
